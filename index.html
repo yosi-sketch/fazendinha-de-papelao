@@ -7,8 +7,8 @@
 <meta name="claude:search" content="Página de vendas de um PDF com 50 moldes de papel para montar uma fazenda com crianças. Mostra a capa, como ler o molde, a fazenda montada, um catálogo clicável dos 50 moldes, para quem é, a oferta de R$ 19,90 e perguntas frequentes. Visual caseiro com verde de pasto e vermelho de celeiro.">
 <meta name="description" content="50 moldes em PDF para imprimir, recortar e montar uma fazenda inteira com as crianças. R$ 19,90, pagamento único.">
 <meta property="og:title" content="Muuu! Fazendinha de Papelão · 50 moldes para imprimir">
-<meta property="og:image" content="img/fazenda.webp">
-<link rel="preload" as="image" href="img/capa.webp">
+<meta property="og:image" content="img/hero.webp">
+<link rel="preload" as="image" href="img/hero.webp">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/latin-800.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/latin-600.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/nunito@5/latin-500.css">
@@ -47,8 +47,8 @@ section{padding:64px 0}
 .chip{background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
 .chip b{display:block;font-family:Fraunces,serif;font-size:28px;color:var(--red);line-height:1}
 .chip span{font-size:12.5px;font-weight:800;color:var(--mut)}
-.cover{position:relative;max-width:400px;margin:0 auto}
-.cover img{border-radius:6px 14px 14px 6px;box-shadow:-10px 0 0 -4px #e9dfcc,-18px 0 0 -8px #dfd2ba,0 30px 60px rgba(59,42,30,.28);transform:rotate(2deg)}
+.cover{position:relative;max-width:480px;margin:0 auto}
+.cover img{border-radius:22px;border:6px solid #fff;box-shadow:0 30px 60px rgba(59,42,30,.28);transform:rotate(1.2deg)}
 .cover .tag{position:absolute;left:-14px;bottom:28px;background:var(--yel);border:3px solid var(--ink);border-radius:14px;padding:8px 14px;font-weight:900;font-size:15px;transform:rotate(-4deg);box-shadow:0 8px 18px rgba(0,0,0,.15)}
 /* dor */
 .dor{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -154,7 +154,8 @@ footer b{color:#fff}
  section{padding:48px 0}
  .hero{padding-top:26px}
  .hero .g,.farm .g{grid-template-columns:1fr;gap:28px}
- .hero .cover{order:-1;max-width:170px;margin-bottom:-6px}
+ .hero .cover{order:-1;max-width:100%;margin:0 4px -4px}
+ .cover img{transform:none;border-width:4px;border-radius:18px;aspect-ratio:1;object-fit:cover;object-position:50% 78%}
  .cover .tag{font-size:12px;left:-30px;bottom:14px;padding:6px 10px}
  .hero .txt{text-align:left}
  .chips{grid-template-columns:repeat(4,1fr)}
@@ -189,7 +190,7 @@ footer b{color:#fff}
    <a class="btn" href="https://pay.cakto.com.br/3bi97kb_1545598">Quero a fazendinha <small>· R$ 19,90</small></a>
    <div class="trust"><span>Pix ou cartão</span><span>Recebe no e-mail</span><span>Imprime quantas vezes quiser</span></div>
   </div>
-  <div class="cover"><img src="img/capa.webp" width="700" height="990" alt="Capa do PDF Muuu! Fazendinha de Papelão"><div class="tag">50 moldes · 57 páginas</div></div>
+  <div class="cover"><img src="img/hero.webp" width="1000" height="1250" alt="Avó e neta montando a fazendinha de papel, com o PDF de 50 moldes impresso"><div class="tag">50 moldes · 57 páginas</div></div>
  </div>
 </header>
 
@@ -229,7 +230,7 @@ footer b{color:#fff}
 
 <section class="farm">
  <div class="wrap g">
-  <img class="big" src="img/fazenda.webp" width="1000" height="870" loading="lazy" alt="Fazenda de papel montada sobre a mesa">
+  <img class="big" src="img/fazenda2.webp" width="1000" height="787" loading="lazy" alt="Fazenda de papel montada sobre a mesa">
   <div>
    <div class="eyebrow">A fazenda montada</div>
    <h2>Do celeiro ao lago dos patos, tudo no mesmo PDF.</h2>
